@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width", initial-scale=1.0>
+    <title>Q4 Drill 4</title>
+</head>
+<body>
+    <h1>Heat Index Checker</h1>
+
+    <button class="btn btn-info" onclick = "checkHI()">Check</button>
+
+    <script>
+        function checkHI() {
+            var temp = document.getElementById("").value;
+            var humid; //same as temp
+            var HeatIndex; //formula
+
+            var status = "";
+
+            switch (true){
+                case (HeatIndex <= 27): //compare
+                status = "Comfortable / Cool";
+            break;
+        
+        default:
+            status = "";
+        }
+        alert (status);
+        
+        }
+    </script>
